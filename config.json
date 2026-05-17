@@ -1,0 +1,215 @@
+{
+    "description": "Logi MX Mirror: Latin American behavior for Brackets, SQL Star, and @",
+    "manipulators": [
+        {
+            "conditions": [
+                {
+                    "identifiers": [{ "vendor_id": 1133 }],
+                    "type": "device_if"
+                }
+            ],
+            "description": "Key 1 (Next to Ñ): Shift + quote = {",
+            "from": {
+                "key_code": "quote",
+                "modifiers": { "mandatory": ["left_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "quote",
+                    "modifiers": ["left_option"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "conditions": [
+                {
+                    "identifiers": [{ "vendor_id": 1133 }],
+                    "type": "device_if"
+                }
+            ],
+            "description": "Key 1 (Next to Ñ): quote = [",
+            "from": { "key_code": "quote" },
+            "to": [
+                {
+                    "key_code": "open_bracket",
+                    "modifiers": ["left_option"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "conditions": [
+                {
+                    "identifiers": [{ "vendor_id": 1133 }],
+                    "type": "device_if"
+                }
+            ],
+            "description": "Key 2 (Right of Key 1): Shift + backslash = }",
+            "from": {
+                "key_code": "backslash",
+                "modifiers": { "mandatory": ["left_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "backslash",
+                    "modifiers": ["left_option"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "conditions": [
+                {
+                    "identifiers": [{ "vendor_id": 1133 }],
+                    "type": "device_if"
+                }
+            ],
+            "description": "Key 2 (Right of Key 1): backslash = ]",
+            "from": { "key_code": "backslash" },
+            "to": [
+                {
+                    "key_code": "close_bracket",
+                    "modifiers": ["left_option"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "conditions": [
+                {
+                    "identifiers": [{ "vendor_id": 1133 }],
+                    "type": "device_if"
+                }
+            ],
+            "description": "Key 3 (Next to P): Shift + open_bracket = ¨",
+            "from": {
+                "key_code": "open_bracket",
+                "modifiers": { "mandatory": ["left_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "quote",
+                    "modifiers": ["left_shift"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "conditions": [
+                {
+                    "identifiers": [{ "vendor_id": 1133 }],
+                    "type": "device_if"
+                }
+            ],
+            "description": "Key 3 (Next to P): open_bracket = ´",
+            "from": { "key_code": "open_bracket" },
+            "to": [{ "key_code": "quote" }],
+            "type": "basic"
+        },
+        {
+            "conditions": [
+                {
+                    "identifiers": [{ "vendor_id": 1133 }],
+                    "type": "device_if"
+                }
+            ],
+            "description": "Key 4 (Right of Key 3): Shift + close_bracket = * (SQL Star)",
+            "from": {
+                "key_code": "close_bracket",
+                "modifiers": { "mandatory": ["left_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "close_bracket",
+                    "modifiers": ["left_shift"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "conditions": [
+                {
+                    "identifiers": [{ "vendor_id": 1133 }],
+                    "type": "device_if"
+                }
+            ],
+            "description": "Key 4 (Right of Key 3): close_bracket = +",
+            "from": { "key_code": "close_bracket" },
+            "to": [{ "key_code": "close_bracket" }],
+            "type": "basic"
+        },
+        {
+            "conditions": [
+                {
+                    "identifiers": [{ "vendor_id": 1133 }],
+                    "type": "device_if"
+                }
+            ],
+            "description": "Hashtag symbol: Shift + 3 = #",
+            "from": {
+                "key_code": "3",
+                "modifiers": { "mandatory": ["left_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "3",
+                    "modifiers": ["left_option"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "conditions": [
+                {
+                    "identifiers": [{ "vendor_id": 1133 }],
+                    "type": "device_if"
+                }
+            ],
+            "description": "Vertical bar symbol: non_us_backslash = |",
+            "from": { "key_code": "non_us_backslash" },
+            "to": [
+                {
+                    "key_code": "1",
+                    "modifiers": ["left_option"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "conditions": [
+                {
+                    "identifiers": [{ "vendor_id": 1133 }],
+                    "type": "device_if"
+                }
+            ],
+            "description": "Masculine Ordinal Indicator: Shift + non_us_backslash = º",
+            "from": {
+                "key_code": "non_us_backslash",
+                "modifiers": { "mandatory": ["left_shift"] }
+            },
+            "to": [{ "key_code": "non_us_backslash" }],
+            "type": "basic"
+        },
+        {
+            "conditions": [
+                {
+                    "identifiers": [{ "vendor_id": 1133 }],
+                    "type": "device_if"
+                }
+            ],
+            "description": "Caret: Option + open_bracket = ^",
+            "from": {
+                "key_code": "open_bracket",
+                "modifiers": { "mandatory": ["left_option"] }
+            },
+            "to": [
+                {
+                    "key_code": "open_bracket",
+                    "modifiers": ["left_shift"]
+                }
+            ],
+            "type": "basic"
+        }
+    ]
+}
